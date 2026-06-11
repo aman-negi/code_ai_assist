@@ -1,0 +1,6 @@
+chromadb
+ollama
+requests
+beautifulsoup4
+lxml
+tqdm

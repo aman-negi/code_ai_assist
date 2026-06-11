@@ -1,0 +1,41 @@
+name: Trading Assistant
+version: "1"
+
+models:
+  - name: QwenGeneral
+    provider: ollama
+    model: qwen3:14b
+    apiBase: http://localhost:11434
+    roles:
+      - chat
+      - edit
+      - apply
+    capabilities:
+      - tool_use
+  - name: QwenCoder
+    provider: ollama
+    model: hhao/qwen2.5-coder-tools:14b
+    apiBase: http://localhost:11434
+    roles:
+      - chat
+      - edit
+      - apply
+    capabilities:
+      - tool_use
+  
+
+tabAutocompleteModel:
+  provider: ollama
+  model: qwen3:14b
+  apiBase: http://localhost:11434
+
+mcpServers:
+  - name: trading-assistant
+    type: stdio
+    command: C:/Users/LENOVO/Desktop/work/code_ai_assist/venv/Scripts/uv.exe
+    args:
+      - run
+      - --python
+      - C:/Users/LENOVO/Desktop/work/code_ai_assist/venv/Scripts/python.exe
+      - C:/Users/LENOVO/Desktop/work/code_ai_assist/mcp_server.py
+

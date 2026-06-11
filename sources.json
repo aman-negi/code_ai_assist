@@ -1,0 +1,58 @@
+{
+  "broker_docs": [
+    {
+      "url": "https://myapi.fyers.in/docsv3",
+      "depth": 4
+    }
+  ],
+
+  "framework_docs": [
+    {
+      "url": "https://fastapi.tiangolo.com/",
+      "depth": 2
+    },
+    {
+      "url": "https://docs.pydantic.dev/latest/",
+      "depth": 2
+    },
+    {
+      "url": "https://docs.sqlalchemy.org/",
+      "depth": 2
+    },
+    {
+      "url": "https://docs.pytest.org/en/stable/",
+      "depth": 2
+    }
+  ],
+
+  "trading_frameworks": [
+    {
+      "url": "https://www.backtrader.com/docu/",
+      "depth": 3
+    },
+    {
+      "url": "https://www.freqtrade.io/en/stable/",
+      "depth": 3
+    }
+  ],
+
+  "strategy_sources": [
+    {
+      "url": "https://tradesearcher.ai/strategies",
+      "depth": 3
+    },
+        {
+      "url": "https://www.quantifiedstrategies.com/",
+      "depth": 3
+    },
+    {
+      "url": "https://www.pyquantnews.com/",
+      "depth": 3
+    },
+    {
+      "url": "https://www.quantconnect.com/docs/",
+      "depth": 3
+    }
+  ]
+
+}
